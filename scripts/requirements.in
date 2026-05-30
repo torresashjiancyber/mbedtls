@@ -1,0 +1,4 @@
+# Build and test tooling dependencies for mbedtls
+# These dependencies are used by CI/CD pipelines and development scripts
+mypy==0.780
+pylint==2.4.4
